@@ -1,0 +1,27 @@
+{
+  "name": "back",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+      "prod": "",
+      "dev": "nodemon index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+      "axios": "^1.7.7",
+      "cors": "^2.8.5",
+      "dotenv": "^16.4.5",
+      "express": "^4.21.1",
+      "mongoose": "^8.7.1",
+      "ts-node": "^10.9.2",
+      "typescript": "^5.6.3"
+  },
+  "devDependencies": {
+      "@types/express": "^5.0.0",
+      "@types/node": "^22.7.5",
+      "nodemon": "^3.1.7"
+  }
+}
